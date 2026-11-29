@@ -1,0 +1,1 @@
+'use strict';importScripts('sudoku-rules.js?v=1.0');self.onmessage=e=>{const {id,mode,level,seed}=e.data;try{let puzzle;for(let a=0;a<4&&!puzzle;a++){try{puzzle=BVSudoku.generate(mode,level,seed+(a?'|retry'+a:''))}catch(_){}}if(!puzzle||!BVSudoku.validPuzzle(puzzle))throw Error('문제 생성 실패');self.postMessage({id,puzzle})}catch(e){self.postMessage({id,error:String(e.message||e)})}};
