@@ -1,1 +1,32 @@
-{"id":"./","name":"BiteVoyage SUDOKU Master","short_name":"스도쿠 Master","lang":"ko","description":"스도쿠 5종과 매일 새로운 논리 퍼즐","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f3f5f9","theme_color":"#172d47","icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+  "id": "./",
+  "name": "BiteVoyage SUDOKU Master",
+  "short_name": "스도쿠 Master",
+  "lang": "ko",
+  "description": "스도쿠 5종과 매일 새로운 논리 퍼즐",
+  "start_url": "./launch.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f9",
+  "theme_color": "#172d47",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
